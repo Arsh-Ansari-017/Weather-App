@@ -1,0 +1,8 @@
+2025-08-15 17:58:54.029206 - Delhi - 33.09°C, Overcast Clouds, Humidity: 64%, Wind: 0.31 m/s
+2025-08-15 18:01:23.040798 - Boston - 21.06°C, Clear Sky, Humidity: 71%, Wind: 4.07 m/s
+2025-08-15 18:06:57.323085 - Bijnor - 30.61°C, Broken Clouds, Humidity: 75%, Wind: 0.76 m/s
+2025-08-15 18:07:31.681737 - New York - 23.92°C, Clear Sky, Humidity: 61%, Wind: 4.94 m/s
+2026-06-23 16:58:10.473675 - Manhatten - 25.32°C, Broken Clouds, Humidity: 94%, Wind: 1.5 m/s, 1020hPa, 10.0km, 1782210482AM, 1782260905PM,
+2026-06-23 17:11:01.010743 - Bijnor - 41.54°C, Clear Sky, Humidity: 16%, Wind: 6.43 m/s, 995 hPa, 10.0 km, 05:18 AM AM, 07:20 PM PM,
+2026-06-23 17:11:41.358402 - Bijnor - 41.54°C, Clear Sky, Humidity: 16%, Wind: 6.43 m/s, 995 hPa, 10.0 km, 05:18 AM AM, 07:20 PM PM,
+2026-06-23 17:12:02.475089 - Bijnor - 41.54°C, Clear Sky, Humidity: 16%, Wind: 6.43 m/s, 995 hPa, 10.0 km, 05:18 AM AM, 07:20 PM PM,
